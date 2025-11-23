@@ -1,3 +1,8 @@
+vim.keymap.set("n", "<leader>wd", "<C-w>J", { desc = "Move to window below" })
+vim.keymap.set("n", "<leader>wl", "<C-w>L", { desc = "Move to window left" })
+vim.keymap.set("n", "<leader>wr", "<C-w>H", { desc = "Move to window right" })
+vim.keymap.set("n", "<leader>wt", "<C-w>K", { desc = "Move to window top" })
+
 -- LSP
 vim.api.nvim_create_autocmd(
 	"LspAttach",

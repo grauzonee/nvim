@@ -1,33 +1,35 @@
 vim.g.mapleader = " "
+vim.g.maplocalleader = "\\"
 
-vim.o.smarttab = true
+vim.opt.smarttab = true
+vim.opt.shiftwidth = 2
+vim.opt.tabstop = 2
+vim.opt.softtabstop = 2
+vim.opt.expandtab = true
+
+vim.opt.compatible = false
 
 -- Show line numbers
 vim.o.number = true
+vim.o.relativenumber = true
 
 -- Enable mouse
-vim.o.mouse = 'a'
-vim.o.shiftwidth = 4
+vim.o.mouse = "a"
+
 vim.diagnostic.config({
-  virtual_lines = true,
-  signs = true,
-  underline = true,
-  severity_sort = true,
+	virtual_lines = true,
+	signs = true,
+	underline = true,
+	severity_sort = true,
 })
 
 -- Use system clipboard
-vim.o.clipboard = 'unnamedplus'
-require('packer-plugins')
-require('keymaps')
--- Search file
--- Go to definition
+vim.o.clipboard = "unnamedplus"
+require("config.lazy")
+require("keymaps")
+require("netrw")
 -- Search word under cursor
--- Search in current directory
--- Search everywhere
 -- Open in new tab?
 -- Change between tabs
 -- Minimize/maximize
--- Grep search
--- Comment
--- Comment multiline
 -- Change quotes
